@@ -4,7 +4,7 @@
   <li>To get started you will need to add this using statement in your controller if you have not already done so.</li>
 </ol>
 <br>
-<code>using UAngelASPExtentions.ASPMVCControllerExtentions</code></li><br>
+<code>using UAngelASPExtentions.ASPMVCControllerExtentions</code></li><br><br>
 !Note!: The system will save your last model so that there will be no data loss.
 <br>
 <h3>Using the Get RazorTemplate As String</h3>

@@ -1,5 +1,5 @@
 <h3>Getting started with the Bundling Extensions</h3>
-<p>The purpose of the Bundling Controller extensions is to allow for an individual to add per page script bundle and style bundle references from the controller to the head of the view.<br>To get started follow these steps:</p>
+<p>The purpose of the Bundling Controller Extensions is to allow for an individual to add per page script bundle and style bundle references from the controller to the head of the view.<br>To get started follow these steps:</p>
 <ol>
   <li>To get started you will need to add this using statement in your controller if you have not already done so. <br>
 <code>using UAngelASPExtentions.ASPMVCControllerExtentions</code></li>

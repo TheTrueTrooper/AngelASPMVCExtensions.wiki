@@ -3,7 +3,7 @@
 <ol>
   <li>To get started you will need to add this using statement in your controller. <br>
 <code>using UAngelASPExtentions.ExtraExtentions.Strings</code></li>
-  <li>You will also need to add to the view the required code.<br> This will require a few steps if you have not already done so while working with another extension category. If you have followed these steps already in another section please ignore them.<br>
+  <li>You will also need to add required code to the view.<br> This will require a few steps if you have not already done so while working with another extension category. If you have followed these steps already in another section please ignore them.<br>
 <ol>
 <li>
 Use intelsence with the HtmlHelper extensions in the razor view code follow the following steps.:
@@ -17,3 +17,4 @@ Use intelsence with the HtmlHelper extensions in the razor view code follow the 
 </ol>
 </li>
 </ol>
+!Note!: ViewBag.ScriptBundles should be kept empty as the method makes use of this name space.

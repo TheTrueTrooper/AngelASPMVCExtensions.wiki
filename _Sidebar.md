@@ -7,6 +7,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/TheTrueTrooper/AngelASPExtentions/wiki/Controller-Extensions-Bundling" >Bundling Extensions</a>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/TheTrueTrooper/AngelASPExtentions/wiki/Controller-Extensions-Razor-and-Json-Templating-to-String" >Razor and Json Templating</a>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/TheTrueTrooper/AngelASPExtentions/wiki/Controller-Extensions-Redirects" >Redirect Extensions</a>
 <hr>
 <h4>HTMLHelperExtensions</h4>
 

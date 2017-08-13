@@ -1,7 +1,9 @@
 <h3>Getting started with the Razor and Json Templating to String</h3>
 <p>The purpose of the Razor and Json Templating to String Controller Extensions is to allow for an individual to Use the Razor engine to output to a usable string for Email(extra).<br>To get started follow these steps:</p>
 <ol>
-  <li>To get started you will need to add this using statement in your controller if you have not already done so. <br>
+  <li>To get started you will need to add this using statement in your controller if you have not already done so.</li>
+</ol>
+<br>
 <code>using UAngelASPExtentions.ASPMVCControllerExtentions</code></li>
 !Note!: The system will save your last model so that there will be no data loss.
 <br>

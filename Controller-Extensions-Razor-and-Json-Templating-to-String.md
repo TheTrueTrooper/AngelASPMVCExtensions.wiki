@@ -10,13 +10,13 @@
 <h3>Using the Get RazorTemplate As String</h3>
 Usage Is simple.
 <br>
-Simply call <code>this.GetRazorTemplateAsString("YourViewName", "YourModel")</code> 
+Simply call <code>this.GetRazorTemplateAsString("YourViewName", "YourModel")</code> and it will return a string representation of the razor output for you.
 <br>
 If there is no model and templating is Viewbag based simply call <code>this.GetRazorTemplateAsString("YourViewName")</code> 
 <pre><code>
         /// Gets a String rep. of a view Back after Templateing. This is usefull if you would like to Template an email or something?
         /// returnsThe HTML Templated rep. as a string
-        public static string GetRazorTemplateAsString(this Controller This, string ViewName, object Model = null)
+        public static string GetRazorTemplateAsString(this Controller This, string ViewName, object Model) and it will return a string representation of the Json output for you.
 </code></pre>
 
 <h3>Using the Get Json As String</h3>

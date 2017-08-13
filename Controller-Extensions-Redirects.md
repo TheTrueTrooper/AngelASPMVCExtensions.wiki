@@ -13,7 +13,7 @@ Simply call <code>return this.RedirectToPostAction("YourActionsName", "YourConto
 <br>
 The overloads
 <pre><code>
-        ///     This Redirects to a an action in any controller
+        ///  This Redirects to a an action in any controller
         /// Throws
         ///     an exception if the data is not flat. Use only simple serializable data types in data as a property
         ///     this is to ensure a consitency
@@ -21,10 +21,10 @@ The overloads
         public static ActionResult RedirectToPostAction(this Controller This, string Action, string Contoller, object Data)
         
 
-        ///     This Redirects to a an action in current controller
+        ///   This Redirects to a an action in current controller
         /// Throws
-        ///     an exception if the data is not flat. Use only simple serializable data types in data as a property
-        ///     this is to ensure a consitency
+        ///   an exception if the data is not flat. Use only simple serializable data types in data as a property
+        ///   this is to ensure a consitency
         /// returnsa PostRedirectResult that redirects to a post
         public static ActionResult RedirectToPostAction(this Controller This, string Action, object Data)
 </code></pre>

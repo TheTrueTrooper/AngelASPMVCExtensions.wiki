@@ -8,14 +8,12 @@
   <li>Inability to add file data annotations such as size.</li>
   <li>Inability to add full URLs, as the current URL methods did not include the server or port. (say you wanted to redirect from a email not on the server.)</li>
 </ol> 
-</div>
 
 It also adds some other functionality such as:
-<div>
 <ol>
   <li>Extra handy string extensions.</li>
   <li>Extra CSS to inline engine(coming soon).</li>
 </ol> 
-</div>
+
 So If you had any of these Problems look no further.
 </p>

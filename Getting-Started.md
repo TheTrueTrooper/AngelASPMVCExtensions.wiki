@@ -14,11 +14,3 @@ Here is a quick overview of using statements from the root AngelASPExtentions na
 </ol>
 
 There may be additional set up depending on the particular name space such as ASPMVCRazorHTMLHelperExtentions. We will elaborate in the sections on these specifics.
-
-Additionally to use intelsence with the HtmlHelper extensions in the razor view code follow the following steps:
-<ol>
-  <li><code>Find the "~\Views\webconfig" file</code></li> 
-  <li><code>In the file find the 'namespaces'; under 'pages pageBaseType="System.Web.Mvc.WebViewPage"'; under 'system.web.webPages.razor'; under the root.</code></li> 
-  <li><code>Add the line 'add namespace="AngelASPExtentions.ASPMVCRazorHTMLHelperExtentions" /'</code></li>  
-</ol> 
-</p>

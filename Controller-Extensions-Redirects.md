@@ -10,19 +10,20 @@
 Usage Is simple.
 <br>
 Simply call <code>return this.RedirectToPostAction("YourActionsName", "YourContollersName", "YourModel")</code> and redirect the user
+<br>
 The overloads
 <pre><code>
         ///     This Redirects to a an action in any controller
         /// Throws
-        ///     an exeption if the data is not flat. Use only simple serialzable data types in data as a property
+        ///     an exception if the data is not flat. Use only simple serializable data types in data as a property
         ///     this is to ensure a consitency
         /// returns a PostRedirectResult that redirects to a post
         public static ActionResult RedirectToPostAction(this Controller This, string Action, string Contoller, object Data)
         
 
-        ///     This Redirects to a an action in curret controller
+        ///     This Redirects to a an action in current controller
         /// Throws
-        ///     an exeption if the data is not flat. Use only simple serialzable data types in data as a property
+        ///     an exception if the data is not flat. Use only simple serializable data types in data as a property
         ///     this is to ensure a consitency
         /// returnsa PostRedirectResult that redirects to a post
         public static ActionResult RedirectToPostAction(this Controller This, string Action, object Data)

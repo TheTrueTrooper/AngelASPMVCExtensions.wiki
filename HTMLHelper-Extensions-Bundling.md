@@ -30,35 +30,96 @@ To add a script simply follow these steps:
 
 Over Loads include
 <pre><code>
-        ///     You should consider HtmlHelper.AddToRenderScriptBundles extention first as this is bad practice but might be useful
-        ///     For Use on controllers side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention
-        ///     this one in particular is used For script bundles
-        ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all
-        /// throws exeption on 
-        ///   ViewBag.ScriptBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles
-        /// Returns 
-        ///     the Controller for easy Chaining that is line seperatatable for easy read
-        public static Controller AddToRenderScriptBundles(this Controller This, string[] ScriptBundles)
+         /// <summary> 
+         ///     For Use on view side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention 
+         ///     this one in particular is used For style bundles 
+         ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all 
+         /// throws exeption on  
+         ///   ViewBag.StyleBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles 
+         /// Returns  
+         ///     the Conroller for easy Chaining that is line seperatatable for easy read 
+         /// </summary> 
+         /// <param name="This">The HtmlHelper to chain off(us this. in method)</param> 
+         /// <param name="StyleBundles">A list of virtual paths on which to find StyleBundles</param> 
+         /// <returns>HtmlHelper for chaining</returns> 
+         public static HtmlHelper AddToRenderStyleBundles(this HtmlHelper This, string[] StyleBundles) 
 
-        ///     You should consider HtmlHelper.AddToRenderScriptBundles extention first as this is bad practice but might be useful
-        ///     For Use on controllers side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention
-        ///     this one in particular is used For script bundles
-        ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all
-        /// throws exeption on 
-        ///   ViewBag.ScriptBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles
-        /// Returns 
-        ///     the Controller for easy Chaining that is line seperatatable for easy read
-        public static Controller AddToRenderScriptBundles(this Controller This, List<string> ScriptBundles)
+ 
+         /// <summary> 
+         ///     For Use on view side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention 
+         ///     this one in particular is used For style bundles 
+         ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all 
+         /// throws exeption on  
+         ///   ViewBag.StyleBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles 
+         /// Returns  
+         ///     the Conroller for easy Chaining that is line seperatatable for easy read 
+         /// </summary> 
+         /// <param name="This">The HtmlHelper to chain off(us this. in method)</param> 
+         /// <param name="StyleBundles">A list of virtual paths on which to find StyleBundles</param> 
+         /// <returns>HtmlHelper for chaining</returns> 
+         public static HtmlHelper AddToRenderStyleBundles(this HtmlHelper This, List<string> StyleBundles) 
 
-        ///     You should consider HtmlHelper.AddToRenderScriptBundles extention first as this is bad practice but might be useful
-        ///     For Use on controllers side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention
-        ///     this one in particular is used For script bundles
-        ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all
-        /// throws exeption on 
-        ///   ViewBag.ScriptBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles
-        /// Returns 
-        ///     the Controller for easy Chaining that is line seperatatable for easy read
-        public static Controller AddToRenderScriptBundles(this Controller This, string ScriptBundles)
+ 
+         /// <summary> 
+         ///     For Use on view side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention 
+         ///     this one in particular is used For style bundles 
+         ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all 
+         /// throws exeption on  
+         ///   ViewBag.StyleBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles 
+         /// Returns  
+         ///     the Conroller for easy Chaining that is line seperatatable for easy read 
+         /// Note 
+         ///     Does nothing if input is null useful for place holding or templating  
+         ///     This also means it ill not throw unless it has input 
+         /// </summary> 
+         /// <param name="This">The HtmlHelper to chain off(us this. in method)</param> 
+         /// <param name="StyleBundles">A list of virtual paths on which to find StyleBundles</param> 
+         /// <returns>HtmlHelper for chaining</returns> 
+         public static HtmlHelper AddToRenderStyleBundles(this HtmlHelper This, string StyleBundles) 
+
+ 
+         /// <summary> 
+         ///     For Use on view side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention 
+         ///     this one in particular is used For script bundles 
+         ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all 
+         /// throws exeption on  
+         ///   ViewBag.ScriptBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles 
+         /// Returns  
+         ///     the Conroller for easy Chaining that is line seperatatable for easy read 
+         /// </summary> 
+         /// <param name="This">The HtmlHelper to chain off(us this. in method)</param> 
+         /// <param name="StyleBundles">A list of virtual paths on which to find ScriptBundles</param> 
+         /// <returns>HtmlHelper for chaining</returns> 
+         public static HtmlHelper AddToRenderScriptBundles(this HtmlHelper This, string[] ScriptBundles) 
+
+ 
+         /// <summary> 
+         ///     For Use on view side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention 
+         ///     this one in particular is used For script bundles 
+         ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all 
+         /// throws exeption on  
+         ///   ViewBag.ScriptBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles 
+         /// Returns  
+         ///     the Conroller for easy Chaining that is line seperatatable for easy read 
+         /// </summary> 
+         /// <param name="This">The HtmlHelper to chain off(us this. in method)</param> 
+         /// <param name="StyleBundles">A list of virtual paths on which to find ScriptBundles</param> 
+         /// <returns>HtmlHelper for chaining</returns> 
+         public static HtmlHelper AddToRenderScriptBundles(this HtmlHelper This, List<string> ScriptBundles) 
+
+         /// <summary> 
+         ///     For Use on views side to create a list for Rendering in view using Html.VRenderBundlesSylesAndScripts extention 
+         ///     this one in particular is used For script bundles 
+        ///     Is useful for perpage bundles so it can be rendered in the head while not Requiring it for all 
+         /// throws exeption on  
+         ///   ViewBag.ScriptBundles not being NULL and is not a Array as presset by earlier call, because it adds your list to ViewBag.StyleBundles 
+         /// Returns  
+         ///     the HtmlHelper for easy Chaining that is line seperatatable for easy read 
+         /// </summary> 
+         /// <param name="This">The HtmlHelper to chain off(us this. in method)</param> 
+         /// <param name="StyleBundles">A list of virtual paths on which to find ScriptBundles</param> 
+         /// <returns>HtmlHelper for chaining</returns> 
+         public static HtmlHelper AddToRenderScriptBundles(this HtmlHelper This, string ScriptBundles = null) 
 </code></pre>
 <h5>Style Bundles</h5>
 To add a style simply follow these steps:

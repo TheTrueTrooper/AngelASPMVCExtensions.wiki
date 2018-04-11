@@ -64,7 +64,7 @@ Over Loads include
 To add a style simply follow these steps:
 <ol>
   <li>Make a style bundle. If you need help with this visit <a href="https://docs.microsoft.com/en-us/aspnet/mvc/overview/performance/bundling-and-minification">Bundling and Magnification Documents</a>  as the bundling system its self is a MS product.</li>
-  <li>Then you will need to the following code to your controller where appropriate. <code>this.AddToRenderStyleBundles("~YourBundle")</code> and it will return a the contoller so that you can chain call.</li>
+  <li>Then you will need to the following code to your controller where appropriate. <code>@Html.AddToRenderStyleBundles("~YourBundle")</code> and it will return a the contoller so that you can chain call.</li>
 </ol>
 
 Over Loads include

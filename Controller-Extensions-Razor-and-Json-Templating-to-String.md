@@ -10,7 +10,7 @@
 <h3>Using the Get RazorTemplate As String</h3>
 Usage Is simple.
 <br>
-Simply call <code>this.GetRazorTemplateAsString("YourViewName", "YourModel")</code> and it will return a string representation of the razor output for you.
+Simply call <code>this.GetRazorTemplateAsString("YourViewsName", "YourModel")</code> and it will return a string representation of the razor output for you.
 <br>
 If there is no model and templating is Viewbag based simply call <code>this.GetRazorTemplateAsString("YourViewName") and it will return a string representation of the Json output for you.</code> 
 <pre><code>

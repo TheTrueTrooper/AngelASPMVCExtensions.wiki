@@ -11,4 +11,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/TheTrueTrooper/AngelASPExtentions/wiki/Controller-Extensions-Redirects" >Redirect Extensions</a>
 <hr>
 <h4>HTMLHelperExtensions</h4>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/TheTrueTrooper/AngelASPExtentions/wiki/Controller-Extensions-Redirects" >Script And Style Bundling Extensions</a>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/TheTrueTrooper/AngelASPExtentions/wiki/HTMLHelper-Extensions-Bundling" >Script And Style Bundling Extensions</a>
